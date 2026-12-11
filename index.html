@@ -111,6 +111,13 @@
     transition: background 0.2s ease;
   }
   .btn:hover { background: var(--clay-dark); }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+  .btn-row .btn { margin-top: 0; }
+  .btn-line { background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: 17px 33px; }
+  .btn-line:hover { background: var(--sand-deep); }
+  .check-line { margin-top: 28px; color: var(--ink-soft); font-size: 17px; }
+  .check-line a { border-bottom: 1px solid var(--clay); text-decoration: none; }
+  .check-line a:hover { color: var(--clay); }
 
   /* Sections */
   section { padding: 100px 0; border-bottom: 1px solid var(--line); }
@@ -278,7 +285,10 @@
     <div class="eyebrow">For founders closing a software company</div>
     <h1>A second life for the records your company <em>leaves behind.</em></h1>
     <p>Closing a company means writing off years of work. The code history, tickets, docs and internal knowledge you built can still have value. AI companies license this kind of historical business data to train and test their models.</p>
-    <a href="#contact" class="btn">Start a conversation</a>
+    <div class="btn-row">
+      <a href="#contact" class="btn">Start a conversation</a>
+      <a href="https://claude.ai/artifact/UJ7atYATQJmA4gz9fWqqpw" class="btn btn-line" target="_blank" rel="noopener">Check your records</a>
+    </div>
   </div>
 </header>
 
@@ -404,6 +414,7 @@
     <h2>Closing a company? Let's talk before the data is gone.</h2>
     <p class="lead">A short email is enough to start. Tell me what your company built and which tools you used.</p>
     <a class="email" href="mailto:paul@amkadata.com">paul@amkadata.com</a>
+    <p class="check-line">Not sure yet? <a href="https://claude.ai/artifact/UJ7atYATQJmA4gz9fWqqpw" target="_blank" rel="noopener">Try the records check</a>. It takes a few minutes, and nothing you enter is sent anywhere.</p>
   </div>
 </section>
 
